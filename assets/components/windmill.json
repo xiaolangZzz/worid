@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "id": "windmill",
+  "name": "木叶风车",
+  "forward": "+z",
+  "model": {
+    "type": "primitives",
+    "root": {
+      "id": "windmill",
+      "children": [
+        {
+          "id": "foundation",
+          "geometry": {
+            "type": "cylinder"
+          },
+          "material": {
+            "color": "#8c7780"
+          },
+          "transform": {
+            "position": [0, 0.14, 0],
+            "scale": [0.8, 0.28, 0.8]
+          }
+        },
+        {
+          "id": "tower",
+          "geometry": {
+            "type": "cylinder"
+          },
+          "material": {
+            "color": "#ebcca0"
+          },
+          "transform": {
+            "position": [0, 1.39, 0],
+            "scale": [0.68, 2.4, 0.68]
+          }
+        },
+        {
+          "id": "roof",
+          "geometry": {
+            "type": "cone"
+          },
+          "material": {
+            "color": "#a54e3c"
+          },
+          "transform": {
+            "position": [0, 3, 0],
+            "scale": [0.87, 0.88, 0.87]
+          }
+        },
+        {
+          "id": "door",
+          "geometry": {
+            "type": "box"
+          },
+          "material": {
+            "color": "#804e3a"
+          },
+          "transform": {
+            "position": [0, 0.59, 0.656],
+            "scale": [0.34, 0.84, 0.08]
+          }
+        },
+        {
+          "id": "window",
+          "geometry": {
+            "type": "box"
+          },
+          "material": {
+            "color": "#729ca3"
+          },
+          "transform": {
+            "position": [0, 1.57, 0.68],
+            "scale": [0.28, 0.28, 0.06]
+          }
+        },
+        {
+          "id": "rotor",
+          "transform": {
+            "position": [0, 2.48, 0.82]
+          },
+          "children": [
+            {
+              "id": "hub",
+              "geometry": {
+                "type": "cylinder"
+              },
+              "material": {
+                "color": "#9b6244"
+              },
+              "transform": {
+                "position": [0, 0, 0.11],
+                "scale": [0.18, 0.25, 0.18],
+                "rotation": [1.570796, 0, 0]
+              }
+            },
+            {
+              "id": "blade-1",
+              "transform": {
+                "rotation": [0, 0, 0.0]
+              },
+              "children": [
+                {
+                  "id": "spoke-1",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#75483a"
+                  },
+                  "transform": {
+                    "position": [0, 0.81, 0],
+                    "scale": [0.11, 1.55, 0.11]
+                  }
+                },
+                {
+                  "id": "sail-1",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#f4deb1"
+                  },
+                  "transform": {
+                    "position": [-0.16, 1.03, 0.065],
+                    "scale": [0.37, 0.86, 0.075]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "blade-2",
+              "transform": {
+                "rotation": [0, 0, 1.570796]
+              },
+              "children": [
+                {
+                  "id": "spoke-2",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#75483a"
+                  },
+                  "transform": {
+                    "position": [0, 0.81, 0],
+                    "scale": [0.11, 1.55, 0.11]
+                  }
+                },
+                {
+                  "id": "sail-2",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#f4deb1"
+                  },
+                  "transform": {
+                    "position": [-0.16, 1.03, 0.065],
+                    "scale": [0.37, 0.86, 0.075]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "blade-3",
+              "transform": {
+                "rotation": [0, 0, 3.141593]
+              },
+              "children": [
+                {
+                  "id": "spoke-3",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#75483a"
+                  },
+                  "transform": {
+                    "position": [0, 0.81, 0],
+                    "scale": [0.11, 1.55, 0.11]
+                  }
+                },
+                {
+                  "id": "sail-3",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#f4deb1"
+                  },
+                  "transform": {
+                    "position": [-0.16, 1.03, 0.065],
+                    "scale": [0.37, 0.86, 0.075]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "blade-4",
+              "transform": {
+                "rotation": [0, 0, 4.712389]
+              },
+              "children": [
+                {
+                  "id": "spoke-4",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#75483a"
+                  },
+                  "transform": {
+                    "position": [0, 0.81, 0],
+                    "scale": [0.11, 1.55, 0.11]
+                  }
+                },
+                {
+                  "id": "sail-4",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#f4deb1"
+                  },
+                  "transform": {
+                    "position": [-0.16, 1.03, 0.065],
+                    "scale": [0.37, 0.86, 0.075]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "animations": [
+    {
+      "name": "spin",
+      "duration": 5,
+      "loop": true,
+      "tracks": [
+        {
+          "target": "rotor",
+          "property": "rotation",
+          "axis": "z",
+          "type": "keyframes",
+          "keys": [
+            [0, 0],
+            [5, 6.283185307179586]
+          ]
+        }
+      ]
+    }
+  ]
+}

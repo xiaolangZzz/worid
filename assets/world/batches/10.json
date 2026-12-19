@@ -1,0 +1,10 @@
+{
+  "operations" : [ {
+    "type" : "object.update",
+    "objectId" : "ridge-11",
+    "transform" : {
+      "scale" : [ 1.15, 2.6, 1.15 ]
+    }
+  } ],
+  "requestId" : "8d1b90d5-157e-4cdd-9f26-9f93bff3b53e"
+}

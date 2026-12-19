@@ -1,0 +1,281 @@
+{
+  "requestId" : "7fb8d752-f3b8-4c34-8314-027a43601ce4",
+  "operations" : [ {
+    "type" : "component.create",
+    "instanceId" : "chick-yellow-1",
+    "definition" : {
+      "version" : 1,
+      "id" : "chick-yellow",
+      "name" : "小黄鸡",
+      "model" : {
+        "type" : "primitives",
+        "root" : {
+          "id" : "chick",
+          "children" : [ {
+            "id" : "chick-body-pivot",
+            "transform" : {
+              "position" : [ 0, 0.3, 0 ]
+            },
+            "children" : [ {
+              "id" : "chick-body",
+              "transform" : {
+                "position" : [ 0, 0, 0 ],
+                "scale" : [ 0.28, 0.25, 0.3 ]
+              },
+              "castShadow" : true,
+              "receiveShadow" : true,
+              "geometry" : {
+                "type" : "icosahedron",
+                "detail" : 1
+              },
+              "material" : {
+                "color" : "#ffd94a"
+              }
+            }, {
+              "id" : "chick-head",
+              "transform" : {
+                "position" : [ 0, 0.21, 0.07 ]
+              },
+              "children" : [ {
+                "id" : "chick-head-mesh",
+                "transform" : {
+                  "position" : [ 0, 0, 0 ],
+                  "scale" : [ 0.17, 0.165, 0.17 ]
+                },
+                "castShadow" : true,
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#ffdf5c"
+                }
+              }, {
+                "id" : "chick-beak",
+                "transform" : {
+                  "position" : [ 0, -0.02, 0.16 ],
+                  "rotation" : [ 1.5708, 0, 0 ],
+                  "scale" : [ 0.05, 0.09, 0.05 ]
+                },
+                "castShadow" : true,
+                "geometry" : {
+                  "type" : "cone"
+                },
+                "material" : {
+                  "color" : "#ff9b21"
+                }
+              }, {
+                "id" : "chick-eye-l",
+                "transform" : {
+                  "position" : [ -0.083, 0.045, 0.138 ],
+                  "scale" : 0.03
+                },
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 0
+                },
+                "material" : {
+                  "color" : "#23232b"
+                }
+              }, {
+                "id" : "chick-eye-r",
+                "transform" : {
+                  "position" : [ 0.083, 0.045, 0.138 ],
+                  "scale" : 0.03
+                },
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 0
+                },
+                "material" : {
+                  "color" : "#23232b"
+                }
+              }, {
+                "id" : "chick-tuft",
+                "transform" : {
+                  "position" : [ 0, 0.185, 0.01 ],
+                  "rotation" : [ -0.2, 0, 0 ],
+                  "scale" : [ 0.042, 0.085, 0.042 ]
+                },
+                "castShadow" : true,
+                "geometry" : {
+                  "type" : "cone"
+                },
+                "material" : {
+                  "color" : "#ffbe2e"
+                }
+              } ]
+            }, {
+              "id" : "chick-wing-l",
+              "transform" : {
+                "position" : [ -0.24, 0.05, -0.01 ]
+              },
+              "children" : [ {
+                "id" : "chick-wing-l-mesh",
+                "transform" : {
+                  "position" : [ -0.055, 0, 0 ],
+                  "scale" : [ 0.05, 0.14, 0.19 ]
+                },
+                "castShadow" : true,
+                "geometry" : {
+                  "type" : "box"
+                },
+                "material" : {
+                  "color" : "#ffcf3d"
+                }
+              } ]
+            }, {
+              "id" : "chick-wing-r",
+              "transform" : {
+                "position" : [ 0.24, 0.05, -0.01 ]
+              },
+              "children" : [ {
+                "id" : "chick-wing-r-mesh",
+                "transform" : {
+                  "position" : [ 0.055, 0, 0 ],
+                  "scale" : [ 0.05, 0.14, 0.19 ]
+                },
+                "castShadow" : true,
+                "geometry" : {
+                  "type" : "box"
+                },
+                "material" : {
+                  "color" : "#ffcf3d"
+                }
+              } ]
+            }, {
+              "id" : "chick-tail",
+              "transform" : {
+                "position" : [ 0, 0.1, -0.25 ],
+                "rotation" : [ -1.1, 0, 0 ],
+                "scale" : [ 0.11, 0.16, 0.08 ]
+              },
+              "castShadow" : true,
+              "geometry" : {
+                "type" : "cone"
+              },
+              "material" : {
+                "color" : "#ffbe2e"
+              }
+            } ]
+          }, {
+            "id" : "chick-leg-l",
+            "transform" : {
+              "position" : [ -0.085, 0.09, 0 ],
+              "scale" : [ 0.02, 0.18, 0.02 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "cylinder"
+            },
+            "material" : {
+              "color" : "#f2a02c"
+            }
+          }, {
+            "id" : "chick-leg-r",
+            "transform" : {
+              "position" : [ 0.085, 0.09, 0 ],
+              "scale" : [ 0.02, 0.18, 0.02 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "cylinder"
+            },
+            "material" : {
+              "color" : "#f2a02c"
+            }
+          }, {
+            "id" : "chick-foot-l",
+            "transform" : {
+              "position" : [ -0.085, 0.012, 0.015 ],
+              "scale" : [ 0.065, 0.022, 0.1 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#f2a02c"
+            }
+          }, {
+            "id" : "chick-foot-r",
+            "transform" : {
+              "position" : [ 0.085, 0.012, 0.015 ],
+              "scale" : [ 0.065, 0.022, 0.1 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#f2a02c"
+            }
+          } ]
+        }
+      },
+      "animations" : [ {
+        "name" : "idle",
+        "duration" : 2.4,
+        "loop" : true,
+        "tracks" : [ {
+          "target" : "chick-body-pivot",
+          "type" : "sine",
+          "property" : "position",
+          "axis" : "y",
+          "scope" : "part",
+          "period" : 1.2,
+          "amplitude" : 0.02
+        }, {
+          "target" : "chick-head",
+          "type" : "sine",
+          "property" : "rotation",
+          "axis" : "x",
+          "scope" : "part",
+          "period" : 1.2,
+          "amplitude" : 0.14,
+          "phase" : 0.9
+        }, {
+          "target" : "chick-wing-l",
+          "type" : "sine",
+          "property" : "rotation",
+          "axis" : "z",
+          "scope" : "part",
+          "period" : 0.7,
+          "amplitude" : 0.32,
+          "phase" : 3.1416
+        }, {
+          "target" : "chick-wing-r",
+          "type" : "sine",
+          "property" : "rotation",
+          "axis" : "z",
+          "scope" : "part",
+          "period" : 0.7,
+          "amplitude" : 0.32
+        }, {
+          "target" : "chick-tail",
+          "type" : "sine",
+          "property" : "rotation",
+          "axis" : "x",
+          "scope" : "part",
+          "period" : 1.2,
+          "amplitude" : 0.16
+        }, {
+          "target" : "chick-body",
+          "type" : "sine",
+          "property" : "scale",
+          "axis" : "y",
+          "scope" : "part",
+          "period" : 2.4,
+          "amplitude" : 0.03
+        } ]
+      } ],
+      "collision" : true,
+      "forward" : "+z"
+    },
+    "transform" : {
+      "position" : [ 2.86, -0.438, 32.16 ],
+      "rotation" : [ 0, -2.4, 0 ],
+      "scale" : 1
+    }
+  } ]
+}

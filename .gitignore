@@ -1,0 +1,7 @@
+/logs/
+/backend/target/
+/backend/logs/
+.idea/
+*.iml
+.env
+.env.*

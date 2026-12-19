@@ -1,0 +1,21 @@
+{
+  "components": [
+    {
+      "id": "gold-wing-sheep-bird-1",
+      "file": "sheep-bird.json",
+      "revision": 2,
+      "position": [
+        0.15,
+        1.85,
+        -7.3
+      ],
+      "rotation": [
+        0,
+        -0.16,
+        0
+      ],
+      "scale": 0.86,
+      "animation": "hover-flight"
+    }
+  ]
+}
