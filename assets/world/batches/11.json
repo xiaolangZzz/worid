@@ -1,0 +1,28 @@
+{
+  "operations" : [ {
+    "type" : "object.update",
+    "objectId" : "sheep-1",
+    "visible" : false
+  }, {
+    "type" : "object.update",
+    "objectId" : "sheep-2",
+    "visible" : false
+  }, {
+    "type" : "object.update",
+    "objectId" : "sheep-4",
+    "visible" : false
+  }, {
+    "type" : "object.update",
+    "objectId" : "sheep-5",
+    "visible" : false
+  }, {
+    "type" : "object.update",
+    "objectId" : "sheep-10",
+    "visible" : false
+  }, {
+    "type" : "object.update",
+    "objectId" : "sheep-12",
+    "visible" : false
+  } ],
+  "requestId" : "935a111a-46be-4e76-bb71-2ea5f39e016d"
+}

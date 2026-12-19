@@ -1,0 +1,46 @@
+server:
+  address: 127.0.0.1
+  port: 8765
+spring:
+  config:
+    import: "optional:file:./.env[.properties]"
+  ai:
+    model:
+      chat: openai
+      embedding: none
+      image: none
+      audio:
+        speech: none
+        transcription: none
+      moderation: none
+      decision: none
+    openai:
+      # 使用提供方文档给出的 API 基础地址。
+      base-url: https://api.deepseek.com
+      api-key: ${WORLD_AI_API_KEY}
+      timeout: ${WORLD_AI_TIMEOUT:120s}
+      max-retries: ${WORLD_AI_MAX_RETRIES:1}
+      chat:
+        api: responses
+      responses:
+        model: ${WORLD_AI_MODEL:deepseek-flash}
+
+  mvc:
+    problemdetails:
+      enabled: true
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+logging:
+  file:
+    name: ${WORLD_LOG_FILE:logs/worid.log}
+  pattern:
+    level: "%5p [requestId=%X{requestId:--}]"
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 7
+      total-size-cap: 100MB
+world:
+  logging:
+    model-output-preview: ${WORLD_LOG_MODEL_OUTPUT_PREVIEW:false}

@@ -1,0 +1,1187 @@
+{
+  "version": 1,
+  "id": "gold-wing-sheep-bird",
+  "name": "金翼羊鸟",
+  "forward": "+z",
+  "sound": { "src": "sheep.wav", "volume": 0.55, "range": 8, "interval": 11 },
+  "model": {
+    "type": "primitives",
+    "root": {
+      "id": "root",
+      "children": [
+        {
+          "id": "flight-pivot",
+          "children": [
+            {
+              "id": "bird-body",
+              "geometry": {
+                "type": "icosahedron",
+                "detail": 1
+              },
+              "material": {
+                "color": "#3B858A"
+              },
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  0.43,
+                  0.35,
+                  0.61
+                ]
+              }
+            },
+            {
+              "id": "bird-breast",
+              "geometry": {
+                "type": "icosahedron",
+                "detail": 1
+              },
+              "material": {
+                "color": "#A6DAD1"
+              },
+              "transform": {
+                "position": [
+                  0,
+                  -0.1,
+                  0.25
+                ],
+                "scale": [
+                  0.31,
+                  0.235,
+                  0.36
+                ]
+              }
+            },
+            {
+              "id": "neck",
+              "geometry": {
+                "type": "icosahedron",
+                "detail": 1
+              },
+              "material": {
+                "color": "#EAE3D1"
+              },
+              "transform": {
+                "position": [
+                  0,
+                  0.18,
+                  0.39
+                ],
+                "scale": [
+                  0.21,
+                  0.22,
+                  0.24
+                ]
+              }
+            },
+            {
+              "id": "head-pivot",
+              "children": [
+                {
+                  "id": "face",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 1
+                  },
+                  "material": {
+                    "color": "#55525B"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      0.06,
+                      0.08
+                    ],
+                    "scale": [
+                      0.24,
+                      0.26,
+                      0.23
+                    ]
+                  }
+                },
+                {
+                  "id": "muzzle",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 1
+                  },
+                  "material": {
+                    "color": "#EAE3D1"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      -0.055,
+                      0.235
+                    ],
+                    "scale": [
+                      0.18,
+                      0.115,
+                      0.13
+                    ]
+                  }
+                },
+                {
+                  "id": "nose",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#34333F"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      -0.035,
+                      0.348
+                    ],
+                    "scale": [
+                      0.085,
+                      0.052,
+                      0.033
+                    ]
+                  }
+                },
+                {
+                  "id": "wool-cap",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 1
+                  },
+                  "material": {
+                    "color": "#FFF2D8"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      0.245,
+                      0.02
+                    ],
+                    "scale": [
+                      0.265,
+                      0.175,
+                      0.25
+                    ]
+                  }
+                },
+                {
+                  "id": "wool-left",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFF2D8"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.195,
+                      0.18,
+                      0.035
+                    ],
+                    "scale": [
+                      0.115,
+                      0.13,
+                      0.13
+                    ]
+                  }
+                },
+                {
+                  "id": "wool-right",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFF2D8"
+                  },
+                  "transform": {
+                    "position": [
+                      0.195,
+                      0.18,
+                      0.035
+                    ],
+                    "scale": [
+                      0.115,
+                      0.13,
+                      0.13
+                    ]
+                  }
+                },
+                {
+                  "id": "wool-forehead",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFF2D8"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      0.215,
+                      0.205
+                    ],
+                    "scale": [
+                      0.13,
+                      0.12,
+                      0.105
+                    ]
+                  }
+                },
+                {
+                  "id": "left-ear",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#55525B"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.285,
+                      0.11,
+                      0.045
+                    ],
+                    "scale": [
+                      0.18,
+                      0.068,
+                      0.085
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0.26
+                    ]
+                  }
+                },
+                {
+                  "id": "right-ear",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#55525B"
+                  },
+                  "transform": {
+                    "position": [
+                      0.285,
+                      0.11,
+                      0.045
+                    ],
+                    "scale": [
+                      0.18,
+                      0.068,
+                      0.085
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      -0.26
+                    ]
+                  }
+                },
+                {
+                  "id": "left-ear-inner",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#BA8C91"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.326,
+                      0.098,
+                      0.105
+                    ],
+                    "scale": [
+                      0.095,
+                      0.035,
+                      0.025
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0.26
+                    ]
+                  }
+                },
+                {
+                  "id": "right-ear-inner",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#BA8C91"
+                  },
+                  "transform": {
+                    "position": [
+                      0.326,
+                      0.098,
+                      0.105
+                    ],
+                    "scale": [
+                      0.095,
+                      0.035,
+                      0.025
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      -0.26
+                    ]
+                  }
+                },
+                {
+                  "id": "left-eye",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 1
+                  },
+                  "material": {
+                    "color": "#181D29"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.143,
+                      0.116,
+                      0.259
+                    ],
+                    "scale": [
+                      0.043,
+                      0.047,
+                      0.031
+                    ]
+                  }
+                },
+                {
+                  "id": "right-eye",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 1
+                  },
+                  "material": {
+                    "color": "#181D29"
+                  },
+                  "transform": {
+                    "position": [
+                      0.143,
+                      0.116,
+                      0.259
+                    ],
+                    "scale": [
+                      0.043,
+                      0.047,
+                      0.031
+                    ]
+                  }
+                },
+                {
+                  "id": "left-eye-glint",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFFFFF"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.151,
+                      0.129,
+                      0.286
+                    ],
+                    "scale": [
+                      0.013,
+                      0.013,
+                      0.009
+                    ]
+                  }
+                },
+                {
+                  "id": "right-eye-glint",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFFFFF"
+                  },
+                  "transform": {
+                    "position": [
+                      0.135,
+                      0.129,
+                      0.286
+                    ],
+                    "scale": [
+                      0.013,
+                      0.013,
+                      0.009
+                    ]
+                  }
+                },
+                {
+                  "id": "left-horn",
+                  "geometry": {
+                    "type": "cone"
+                  },
+                  "material": {
+                    "color": "#B98A56"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.17,
+                      0.35,
+                      -0.005
+                    ],
+                    "scale": [
+                      0.09,
+                      0.24,
+                      0.09
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0.52
+                    ]
+                  }
+                },
+                {
+                  "id": "right-horn",
+                  "geometry": {
+                    "type": "cone"
+                  },
+                  "material": {
+                    "color": "#B98A56"
+                  },
+                  "transform": {
+                    "position": [
+                      0.17,
+                      0.35,
+                      -0.005
+                    ],
+                    "scale": [
+                      0.09,
+                      0.24,
+                      0.09
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      -0.52
+                    ]
+                  }
+                }
+              ],
+              "transform": {
+                "position": [
+                  0,
+                  0.24,
+                  0.48
+                ]
+              }
+            },
+            {
+              "id": "left-wing-pivot",
+              "children": [
+                {
+                  "id": "left-wing-base",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 1
+                  },
+                  "material": {
+                    "color": "#E9AE3C"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.28,
+                      0,
+                      -0.035
+                    ],
+                    "scale": [
+                      0.36,
+                      0.105,
+                      0.28
+                    ]
+                  }
+                },
+                {
+                  "id": "left-wing-leading",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFD36A"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.51,
+                      0.005,
+                      0.075
+                    ],
+                    "scale": [
+                      0.29,
+                      0.075,
+                      0.13
+                    ],
+                    "rotation": [
+                      0,
+                      -0.18,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "left-wing-middle",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#E9AE3C"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.63,
+                      -0.012,
+                      -0.065
+                    ],
+                    "scale": [
+                      0.38,
+                      0.075,
+                      0.12
+                    ],
+                    "rotation": [
+                      0,
+                      -0.23,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "left-wing-trailing",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#D58B35"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.51,
+                      -0.025,
+                      -0.245
+                    ],
+                    "scale": [
+                      0.32,
+                      0.065,
+                      0.11
+                    ],
+                    "rotation": [
+                      0,
+                      -0.37,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "left-wing-tip",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFD36A"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.83,
+                      -0.012,
+                      -0.07
+                    ],
+                    "scale": [
+                      0.22,
+                      0.055,
+                      0.095
+                    ]
+                  }
+                }
+              ],
+              "transform": {
+                "position": [
+                  -0.33,
+                  0.07,
+                  -0.05
+                ]
+              }
+            },
+            {
+              "id": "right-wing-pivot",
+              "children": [
+                {
+                  "id": "right-wing-base",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 1
+                  },
+                  "material": {
+                    "color": "#E9AE3C"
+                  },
+                  "transform": {
+                    "position": [
+                      0.28,
+                      0,
+                      -0.035
+                    ],
+                    "scale": [
+                      0.36,
+                      0.105,
+                      0.28
+                    ]
+                  }
+                },
+                {
+                  "id": "right-wing-leading",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFD36A"
+                  },
+                  "transform": {
+                    "position": [
+                      0.51,
+                      0.005,
+                      0.075
+                    ],
+                    "scale": [
+                      0.29,
+                      0.075,
+                      0.13
+                    ],
+                    "rotation": [
+                      0,
+                      0.18,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "right-wing-middle",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#E9AE3C"
+                  },
+                  "transform": {
+                    "position": [
+                      0.63,
+                      -0.012,
+                      -0.065
+                    ],
+                    "scale": [
+                      0.38,
+                      0.075,
+                      0.12
+                    ],
+                    "rotation": [
+                      0,
+                      0.23,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "right-wing-trailing",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#D58B35"
+                  },
+                  "transform": {
+                    "position": [
+                      0.51,
+                      -0.025,
+                      -0.245
+                    ],
+                    "scale": [
+                      0.32,
+                      0.065,
+                      0.11
+                    ],
+                    "rotation": [
+                      0,
+                      0.37,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "right-wing-tip",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#FFD36A"
+                  },
+                  "transform": {
+                    "position": [
+                      0.83,
+                      -0.012,
+                      -0.07
+                    ],
+                    "scale": [
+                      0.22,
+                      0.055,
+                      0.095
+                    ]
+                  }
+                }
+              ],
+              "transform": {
+                "position": [
+                  0.33,
+                  0.07,
+                  -0.05
+                ]
+              }
+            },
+            {
+              "id": "left-leg-pivot",
+              "children": [
+                {
+                  "id": "left-shin",
+                  "geometry": {
+                    "type": "cylinder"
+                  },
+                  "material": {
+                    "color": "#C18C59"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      -0.11,
+                      0
+                    ],
+                    "scale": [
+                      0.034,
+                      0.22,
+                      0.034
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "left-foot",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#D3A35C"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      -0.235,
+                      0.055
+                    ],
+                    "scale": [
+                      0.085,
+                      0.05,
+                      0.13
+                    ]
+                  }
+                },
+                {
+                  "id": "left-toe-inner",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#D3A35C"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.037,
+                      -0.24,
+                      0.13
+                    ],
+                    "scale": [
+                      0.034,
+                      0.035,
+                      0.095
+                    ],
+                    "rotation": [
+                      0,
+                      -0.2,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "left-toe-outer",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#D3A35C"
+                  },
+                  "transform": {
+                    "position": [
+                      0.037,
+                      -0.24,
+                      0.13
+                    ],
+                    "scale": [
+                      0.034,
+                      0.035,
+                      0.095
+                    ],
+                    "rotation": [
+                      0,
+                      0.2,
+                      0
+                    ]
+                  }
+                }
+              ],
+              "transform": {
+                "position": [
+                  -0.16,
+                  -0.26,
+                  0.05
+                ],
+                "rotation": [
+                  -0.32,
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "id": "right-leg-pivot",
+              "children": [
+                {
+                  "id": "right-shin",
+                  "geometry": {
+                    "type": "cylinder"
+                  },
+                  "material": {
+                    "color": "#C18C59"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      -0.11,
+                      0
+                    ],
+                    "scale": [
+                      0.034,
+                      0.22,
+                      0.034
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "right-foot",
+                  "geometry": {
+                    "type": "icosahedron",
+                    "detail": 0
+                  },
+                  "material": {
+                    "color": "#D3A35C"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      -0.235,
+                      0.055
+                    ],
+                    "scale": [
+                      0.085,
+                      0.05,
+                      0.13
+                    ]
+                  }
+                },
+                {
+                  "id": "right-toe-inner",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#D3A35C"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.037,
+                      -0.24,
+                      0.13
+                    ],
+                    "scale": [
+                      0.034,
+                      0.035,
+                      0.095
+                    ],
+                    "rotation": [
+                      0,
+                      -0.2,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "right-toe-outer",
+                  "geometry": {
+                    "type": "box"
+                  },
+                  "material": {
+                    "color": "#D3A35C"
+                  },
+                  "transform": {
+                    "position": [
+                      0.037,
+                      -0.24,
+                      0.13
+                    ],
+                    "scale": [
+                      0.034,
+                      0.035,
+                      0.095
+                    ],
+                    "rotation": [
+                      0,
+                      0.2,
+                      0
+                    ]
+                  }
+                }
+              ],
+              "transform": {
+                "position": [
+                  0.16,
+                  -0.26,
+                  0.05
+                ],
+                "rotation": [
+                  -0.32,
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "id": "tail-pivot",
+              "children": [
+                {
+                  "id": "tail-center",
+                  "geometry": {
+                    "type": "cone"
+                  },
+                  "material": {
+                    "color": "#285F68"
+                  },
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      -0.31
+                    ],
+                    "scale": [
+                      0.16,
+                      0.76,
+                      0.1
+                    ],
+                    "rotation": [
+                      -1.5707963267948966,
+                      0,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "id": "tail-left",
+                  "geometry": {
+                    "type": "cone"
+                  },
+                  "material": {
+                    "color": "#3B858A"
+                  },
+                  "transform": {
+                    "position": [
+                      -0.13,
+                      0,
+                      -0.25
+                    ],
+                    "scale": [
+                      0.115,
+                      0.63,
+                      0.085
+                    ],
+                    "rotation": [
+                      -1.5707963267948966,
+                      0,
+                      -0.29
+                    ]
+                  }
+                },
+                {
+                  "id": "tail-right",
+                  "geometry": {
+                    "type": "cone"
+                  },
+                  "material": {
+                    "color": "#3B858A"
+                  },
+                  "transform": {
+                    "position": [
+                      0.13,
+                      0,
+                      -0.25
+                    ],
+                    "scale": [
+                      0.115,
+                      0.63,
+                      0.085
+                    ],
+                    "rotation": [
+                      -1.5707963267948966,
+                      0,
+                      0.29
+                    ]
+                  }
+                }
+              ],
+              "transform": {
+                "position": [
+                  0,
+                  0.02,
+                  -0.47
+                ],
+                "rotation": [
+                  -0.14,
+                  0,
+                  0
+                ]
+              }
+            }
+          ],
+          "transform": {
+            "position": [
+              0,
+              1.25,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "animations": [
+    {
+      "name": "hover-flight",
+      "duration": 4.8,
+      "loop": true,
+      "tracks": [
+        {
+          "target": "flight-pivot",
+          "property": "position",
+          "axis": "y",
+          "type": "sine",
+          "amplitude": 0.16,
+          "period": 2.4
+        },
+        {
+          "target": "flight-pivot",
+          "property": "rotation",
+          "axis": "y",
+          "type": "sine",
+          "amplitude": 0.13,
+          "period": 4.8
+        },
+        {
+          "target": "left-wing-pivot",
+          "property": "rotation",
+          "axis": "z",
+          "type": "sine",
+          "amplitude": 0.73,
+          "period": 0.8,
+          "phase": 3.141592653589793
+        },
+        {
+          "target": "right-wing-pivot",
+          "property": "rotation",
+          "axis": "z",
+          "type": "sine",
+          "amplitude": 0.73,
+          "period": 0.8
+        },
+        {
+          "target": "head-pivot",
+          "property": "rotation",
+          "axis": "x",
+          "type": "sine",
+          "amplitude": 0.085,
+          "period": 1.6
+        },
+        {
+          "target": "tail-pivot",
+          "property": "rotation",
+          "axis": "x",
+          "type": "sine",
+          "amplitude": 0.11,
+          "period": 1.6,
+          "phase": 3.141592653589793
+        },
+        {
+          "target": "left-leg-pivot",
+          "property": "rotation",
+          "axis": "x",
+          "type": "sine",
+          "amplitude": 0.12,
+          "period": 1.6,
+          "phase": 1.5707963267948966
+        },
+        {
+          "target": "right-leg-pivot",
+          "property": "rotation",
+          "axis": "x",
+          "type": "sine",
+          "amplitude": 0.12,
+          "period": 1.6,
+          "phase": 4.71238898038469
+        }
+      ]
+    }
+  ]
+}

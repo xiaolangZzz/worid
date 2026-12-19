@@ -1,0 +1,546 @@
+{
+  "requestId" : "be44e66e-8a86-411d-a40a-4b77d64e0372",
+  "operations" : [ {
+    "type" : "component.replace",
+    "instanceId" : "wolf-gray-1",
+    "definition" : {
+      "version" : 1,
+      "id" : "wolf-gray",
+      "name" : "灰狼",
+      "model" : {
+        "type" : "primitives",
+        "root" : {
+          "id" : "wolf-root",
+          "children" : [ {
+            "id" : "body",
+            "transform" : {
+              "position" : [ 0, 0.72, 0 ],
+              "scale" : [ 0.58, 0.52, 1.16 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#70767f"
+            }
+          }, {
+            "id" : "saddle",
+            "transform" : {
+              "position" : [ 0, 0.95, -0.08 ],
+              "scale" : [ 0.5, 0.14, 0.95 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#5d636c"
+            }
+          }, {
+            "id" : "belly",
+            "transform" : {
+              "position" : [ 0, 0.5, 0.1 ],
+              "scale" : [ 0.44, 0.2, 0.9 ]
+            },
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#b6bbc3"
+            }
+          }, {
+            "id" : "chest",
+            "transform" : {
+              "position" : [ 0, 0.66, 0.55 ],
+              "scale" : [ 0.54, 0.46, 0.34 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#c3c8d0"
+            }
+          }, {
+            "id" : "neck",
+            "transform" : {
+              "position" : [ 0, 0.86, 0.72 ],
+              "scale" : [ 0.38, 0.36, 0.34 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#7d838c"
+            }
+          }, {
+            "id" : "ruff-l",
+            "transform" : {
+              "position" : [ 0.2, 0.78, 0.68 ],
+              "rotation" : [ 0, 0, -0.9 ],
+              "scale" : [ 0.16, 0.26, 0.16 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "cone"
+            },
+            "material" : {
+              "color" : "#cdd2d8"
+            }
+          }, {
+            "id" : "ruff-r",
+            "transform" : {
+              "position" : [ -0.2, 0.78, 0.68 ],
+              "rotation" : [ 0, 0, 0.9 ],
+              "scale" : [ 0.16, 0.26, 0.16 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "cone"
+            },
+            "material" : {
+              "color" : "#cdd2d8"
+            }
+          }, {
+            "id" : "head",
+            "transform" : {
+              "position" : [ 0, 1.0, 0.92 ]
+            },
+            "children" : [ {
+              "id" : "skull",
+              "transform" : {
+                "position" : [ 0, 0, 0 ],
+                "scale" : [ 0.44, 0.4, 0.44 ]
+              },
+              "castShadow" : true,
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#7d838c"
+              }
+            }, {
+              "id" : "brow",
+              "transform" : {
+                "position" : [ 0, 0.17, 0.05 ],
+                "scale" : [ 0.4, 0.14, 0.36 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#6a707a"
+              }
+            }, {
+              "id" : "cheek-l",
+              "transform" : {
+                "position" : [ 0.2, -0.02, -0.02 ],
+                "scale" : [ 0.14, 0.28, 0.26 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#cdd2d8"
+              }
+            }, {
+              "id" : "cheek-r",
+              "transform" : {
+                "position" : [ -0.2, -0.02, -0.02 ],
+                "scale" : [ 0.14, 0.28, 0.26 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#cdd2d8"
+              }
+            }, {
+              "id" : "muzzle",
+              "transform" : {
+                "position" : [ 0, -0.07, 0.3 ],
+                "scale" : [ 0.24, 0.2, 0.36 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#9aa0a9"
+              }
+            }, {
+              "id" : "jaw",
+              "transform" : {
+                "position" : [ 0, -0.18, 0.26 ],
+                "scale" : [ 0.2, 0.09, 0.3 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#b6bbc3"
+              }
+            }, {
+              "id" : "nose",
+              "transform" : {
+                "position" : [ 0, 0, 0.49 ],
+                "scale" : [ 0.12, 0.1, 0.1 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#23252b"
+              }
+            }, {
+              "id" : "fang-l",
+              "transform" : {
+                "position" : [ 0.07, -0.16, 0.4 ],
+                "rotation" : [ 3.1416, 0, 0 ],
+                "scale" : [ 0.05, 0.12, 0.05 ]
+              },
+              "geometry" : {
+                "type" : "cone"
+              },
+              "material" : {
+                "color" : "#f2f2f2"
+              }
+            }, {
+              "id" : "fang-r",
+              "transform" : {
+                "position" : [ -0.07, -0.16, 0.4 ],
+                "rotation" : [ 3.1416, 0, 0 ],
+                "scale" : [ 0.05, 0.12, 0.05 ]
+              },
+              "geometry" : {
+                "type" : "cone"
+              },
+              "material" : {
+                "color" : "#f2f2f2"
+              }
+            }, {
+              "id" : "ear-l",
+              "transform" : {
+                "position" : [ 0.15, 0.32, 0 ],
+                "scale" : [ 0.14, 0.28, 0.14 ]
+              },
+              "castShadow" : true,
+              "geometry" : {
+                "type" : "cone"
+              },
+              "material" : {
+                "color" : "#5b606a"
+              }
+            }, {
+              "id" : "ear-in-l",
+              "transform" : {
+                "position" : [ 0.15, 0.3, 0.045 ],
+                "scale" : [ 0.07, 0.18, 0.07 ]
+              },
+              "geometry" : {
+                "type" : "cone"
+              },
+              "material" : {
+                "color" : "#b98f8a"
+              }
+            }, {
+              "id" : "ear-r",
+              "transform" : {
+                "position" : [ -0.15, 0.32, 0 ],
+                "scale" : [ 0.14, 0.28, 0.14 ]
+              },
+              "castShadow" : true,
+              "geometry" : {
+                "type" : "cone"
+              },
+              "material" : {
+                "color" : "#5b606a"
+              }
+            }, {
+              "id" : "ear-in-r",
+              "transform" : {
+                "position" : [ -0.15, 0.3, 0.045 ],
+                "scale" : [ 0.07, 0.18, 0.07 ]
+              },
+              "geometry" : {
+                "type" : "cone"
+              },
+              "material" : {
+                "color" : "#b98f8a"
+              }
+            }, {
+              "id" : "eye-l",
+              "transform" : {
+                "position" : [ 0.155, 0.07, 0.215 ],
+                "scale" : [ 0.08, 0.07, 0.05 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#ffcf6b",
+                "emissive" : "#ffb84d",
+                "emissiveIntensity" : 0.7
+              }
+            }, {
+              "id" : "eye-r",
+              "transform" : {
+                "position" : [ -0.155, 0.07, 0.215 ],
+                "scale" : [ 0.08, 0.07, 0.05 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#ffcf6b",
+                "emissive" : "#ffb84d",
+                "emissiveIntensity" : 0.7
+              }
+            }, {
+              "id" : "brow-l",
+              "transform" : {
+                "position" : [ 0.155, 0.155, 0.21 ],
+                "scale" : [ 0.1, 0.04, 0.06 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#4d525a"
+              }
+            }, {
+              "id" : "brow-r",
+              "transform" : {
+                "position" : [ -0.155, 0.155, 0.21 ],
+                "scale" : [ 0.1, 0.04, 0.06 ]
+              },
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#4d525a"
+              }
+            } ]
+          }, {
+            "id" : "leg-fl",
+            "transform" : {
+              "position" : [ 0.2, 0.36, 0.46 ],
+              "scale" : [ 0.15, 0.44, 0.15 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "cylinder"
+            },
+            "material" : {
+              "color" : "#6c7178"
+            }
+          }, {
+            "id" : "paw-fl",
+            "transform" : {
+              "position" : [ 0.2, 0.07, 0.5 ],
+              "scale" : [ 0.18, 0.14, 0.24 ]
+            },
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#565b63"
+            }
+          }, {
+            "id" : "leg-fr",
+            "transform" : {
+              "position" : [ -0.2, 0.36, 0.46 ],
+              "scale" : [ 0.15, 0.44, 0.15 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "cylinder"
+            },
+            "material" : {
+              "color" : "#6c7178"
+            }
+          }, {
+            "id" : "paw-fr",
+            "transform" : {
+              "position" : [ -0.2, 0.07, 0.5 ],
+              "scale" : [ 0.18, 0.14, 0.24 ]
+            },
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#565b63"
+            }
+          }, {
+            "id" : "haunch-bl",
+            "transform" : {
+              "position" : [ 0.23, 0.48, -0.42 ],
+              "scale" : [ 0.22, 0.5, 0.36 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#6c7178"
+            }
+          }, {
+            "id" : "leg-bl",
+            "transform" : {
+              "position" : [ 0.23, 0.22, -0.46 ],
+              "scale" : [ 0.15, 0.44, 0.15 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "cylinder"
+            },
+            "material" : {
+              "color" : "#6c7178"
+            }
+          }, {
+            "id" : "paw-bl",
+            "transform" : {
+              "position" : [ 0.23, 0.07, -0.5 ],
+              "scale" : [ 0.18, 0.14, 0.24 ]
+            },
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#565b63"
+            }
+          }, {
+            "id" : "haunch-br",
+            "transform" : {
+              "position" : [ -0.23, 0.48, -0.42 ],
+              "scale" : [ 0.22, 0.5, 0.36 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#6c7178"
+            }
+          }, {
+            "id" : "leg-br",
+            "transform" : {
+              "position" : [ -0.23, 0.22, -0.46 ],
+              "scale" : [ 0.15, 0.44, 0.15 ]
+            },
+            "castShadow" : true,
+            "geometry" : {
+              "type" : "cylinder"
+            },
+            "material" : {
+              "color" : "#6c7178"
+            }
+          }, {
+            "id" : "paw-br",
+            "transform" : {
+              "position" : [ -0.23, 0.07, -0.5 ],
+              "scale" : [ 0.18, 0.14, 0.24 ]
+            },
+            "geometry" : {
+              "type" : "box"
+            },
+            "material" : {
+              "color" : "#565b63"
+            }
+          }, {
+            "id" : "tail",
+            "transform" : {
+              "position" : [ 0, 0.92, -0.6 ],
+              "rotation" : [ -1.0, 0, 0 ]
+            },
+            "children" : [ {
+              "id" : "tail-base",
+              "transform" : {
+                "position" : [ 0, 0.26, 0 ],
+                "scale" : [ 0.2, 0.52, 0.2 ]
+              },
+              "castShadow" : true,
+              "geometry" : {
+                "type" : "box"
+              },
+              "material" : {
+                "color" : "#6a707a"
+              }
+            }, {
+              "id" : "tail-tip",
+              "transform" : {
+                "position" : [ 0, 0.6, 0 ],
+                "scale" : [ 0.16, 0.28, 0.16 ]
+              },
+              "geometry" : {
+                "type" : "cone"
+              },
+              "material" : {
+                "color" : "#dfe3e8"
+              }
+            } ]
+          } ]
+        }
+      },
+      "animations" : [ {
+        "name" : "idle",
+        "duration" : 2.6,
+        "loop" : true,
+        "tracks" : [ {
+          "target" : "tail",
+          "type" : "sine",
+          "property" : "rotation",
+          "axis" : "y",
+          "scope" : "part",
+          "period" : 1.6,
+          "amplitude" : 0.35,
+          "offset" : 0,
+          "phase" : 0
+        }, {
+          "target" : "body",
+          "type" : "sine",
+          "property" : "scale",
+          "axis" : "y",
+          "scope" : "part",
+          "period" : 2.6,
+          "amplitude" : 0.05,
+          "offset" : 0,
+          "phase" : 0
+        }, {
+          "target" : "head",
+          "type" : "sine",
+          "property" : "rotation",
+          "axis" : "x",
+          "scope" : "part",
+          "period" : 2.6,
+          "amplitude" : 0.06,
+          "offset" : 0,
+          "phase" : 0
+        }, {
+          "target" : "ear-l",
+          "type" : "sine",
+          "property" : "rotation",
+          "axis" : "z",
+          "scope" : "part",
+          "period" : 1.3,
+          "amplitude" : 0.12,
+          "offset" : 0,
+          "phase" : 0.5
+        }, {
+          "target" : "ear-r",
+          "type" : "sine",
+          "property" : "rotation",
+          "axis" : "z",
+          "scope" : "part",
+          "period" : 1.3,
+          "amplitude" : -0.12,
+          "offset" : 0,
+          "phase" : 0.5
+        } ]
+      } ],
+      "collision" : true,
+      "forward" : "+z"
+    }
+  } ]
+}

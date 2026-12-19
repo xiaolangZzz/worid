@@ -1,0 +1,10 @@
+{
+  "requestId" : "80865ec4-10f1-4cba-ad51-a1017197f7b8",
+  "operations" : [ {
+    "type" : "object.update",
+    "objectId" : "gold-wing-sheep-bird-1",
+    "transform" : {
+      "position" : [ -4.89, 1.85, -8.36 ]
+    }
+  } ]
+}

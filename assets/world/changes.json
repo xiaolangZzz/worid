@@ -1,0 +1,4069 @@
+{
+  "batches" : [ {
+    "operations" : [ {
+      "type" : "object.update",
+      "objectId" : "gold-wing-sheep-bird-1",
+      "transform" : {
+        "scale" : 1.5
+      }
+    } ],
+    "requestId" : "1b311789-9015-4098-a9e5-1fdd82f425d7"
+  }, {
+    "operations" : [ {
+      "type" : "component.replace",
+      "instanceId" : "sheep-1",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-2",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-3",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-4",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-5",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-6",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-7",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-8",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-9",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-10",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-11",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    }, {
+      "type" : "component.replace",
+      "instanceId" : "sheep-12",
+      "definition" : {
+        "version" : 1,
+        "id" : "sheep-black",
+        "forward" : "+z",
+        "name" : "草原羊",
+        "sound" : { "src" : "sheep.wav", "volume" : 0.55, "range" : 8, "interval" : 11 },
+        "model" : {
+          "type" : "primitives",
+          "root" : {
+            "id" : "gait",
+            "children" : [ {
+              "id" : "legs",
+              "children" : [ {
+                "id" : "leg-left-back",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-left-front",
+                "transform" : {
+                  "position" : [ -0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-left-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-left-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-back",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, -0.48 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-back-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-back-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              }, {
+                "id" : "leg-right-front",
+                "transform" : {
+                  "position" : [ 0.29, 0.39, 0.34 ]
+                },
+                "children" : [ {
+                  "id" : "leg-right-front-wool",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#2b2b33"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.165, 0 ],
+                    "scale" : [ 0.14, 0.34, 0.16 ]
+                  }
+                }, {
+                  "id" : "leg-right-front-hoof",
+                  "geometry" : {
+                    "type" : "box"
+                  },
+                  "material" : {
+                    "color" : "#131318"
+                  },
+                  "transform" : {
+                    "position" : [ 0, -0.328, 0.014 ],
+                    "scale" : [ 0.16, 0.12, 0.183 ]
+                  }
+                } ]
+              } ]
+            }, {
+              "id" : "torso",
+              "children" : [ {
+                "id" : "wool",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#33333d"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.7, -0.12 ],
+                  "scale" : [ 0.53, 0.52, 0.79 ]
+                }
+              }, {
+                "id" : "tail",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#2e2e38"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.68, -0.82 ],
+                  "scale" : [ 0.18, 0.19, 0.23 ]
+                }
+              }, {
+                "id" : "head",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#1c1c24"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.72, 0.56 ],
+                  "scale" : [ 0.29, 0.34, 0.32 ]
+                }
+              }, {
+                "id" : "muzzle",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#14141a"
+                },
+                "transform" : {
+                  "position" : [ 0, 0.57, 0.74 ],
+                  "scale" : [ 0.22, 0.15, 0.18 ]
+                }
+              }, {
+                "id" : "tuft",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#3b3b45"
+                },
+                "transform" : {
+                  "position" : [ 0, 1.02, 0.53 ],
+                  "scale" : [ 0.27, 0.15, 0.24 ]
+                }
+              }, {
+                "id" : "ear-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ -0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, 0.42 ]
+                }
+              }, {
+                "id" : "eye-left",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ -0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-left",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ -0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              }, {
+                "id" : "ear-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#22222a"
+                },
+                "transform" : {
+                  "position" : [ 0.29, 0.81, 0.52 ],
+                  "scale" : [ 0.22, 0.1, 0.12 ],
+                  "rotation" : [ 0, 0, -0.42 ]
+                }
+              }, {
+                "id" : "eye-right",
+                "geometry" : {
+                  "type" : "icosahedron",
+                  "detail" : 1
+                },
+                "material" : {
+                  "color" : "#fffff3"
+                },
+                "transform" : {
+                  "position" : [ 0.13, 0.8, 0.811 ],
+                  "scale" : [ 0.08, 0.096, 0.041 ]
+                }
+              }, {
+                "id" : "pupil-right",
+                "geometry" : {
+                  "type" : "icosahedron"
+                },
+                "material" : {
+                  "color" : "#0f1015"
+                },
+                "transform" : {
+                  "position" : [ 0.122, 0.802, 0.848 ],
+                  "scale" : [ 0.04, 0.053, 0.023 ]
+                }
+              } ]
+            } ]
+          }
+        },
+        "animations" : [ {
+          "name" : "amble",
+          "duration" : 16.2,
+          "loop" : true,
+          "tracks" : [ {
+            "target" : "gait",
+            "property" : "position",
+            "axis" : "z",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 0.5625, 0.0476 ], [ 1.125, 0.1831 ], [ 1.6875, 0.3858 ], [ 2.25, 0.625 ], [ 2.8125, 0.8642 ], [ 3.375, 1.0669 ], [ 3.9375, 1.2024 ], [ 4.5, 1.25 ], [ 8.1, 1.25 ], [ 8.6625, 1.2024 ], [ 9.225, 1.0669 ], [ 9.7875, 0.8642 ], [ 10.35, 0.625 ], [ 10.9125, 0.3858 ], [ 11.475, 0.1831 ], [ 12.0375, 0.0476 ], [ 12.6, 0 ], [ 16.2, 0 ] ]
+          }, {
+            "target" : "gait",
+            "property" : "rotation",
+            "axis" : "y",
+            "type" : "keyframes",
+            "keys" : [ [ 0, 0 ], [ 6.7, 0 ], [ 8.1, 3.141593 ], [ 14.8, 3.141593 ], [ 16.2, 6.283185 ] ]
+          }, {
+            "target" : "torso",
+            "property" : "position",
+            "axis" : "y",
+            "type" : "sine",
+            "amplitude" : 0.014,
+            "period" : 2.7
+          }, {
+            "target" : "leg-left-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          }, {
+            "target" : "leg-left-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-back",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125,
+            "phase" : 3.141593
+          }, {
+            "target" : "leg-right-front",
+            "property" : "rotation",
+            "axis" : "x",
+            "type" : "sine",
+            "amplitude" : 0.3,
+            "period" : 1.3125
+          } ]
+        } ]
+      }
+    } ],
+    "requestId" : "3d11b51f-ea2c-4728-8d3a-ec2c7bb1f568"
+  }, {
+    "operations" : [ {
+      "type" : "object.update",
+      "objectId" : "sheep-5",
+      "transform" : {
+        "position" : [ 0.39, 0.01, -1.36 ],
+        "rotation" : [ 0, -0.06, 0 ]
+      }
+    } ],
+    "requestId" : "fbe4fe93-60ef-4a66-8014-6d2f1dbcd885"
+  } ]
+}

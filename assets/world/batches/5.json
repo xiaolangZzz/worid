@@ -1,0 +1,10 @@
+{
+  "operations" : [ {
+    "type" : "object.update",
+    "objectId" : "cloud-11",
+    "transform" : {
+      "scale" : [ 1.8, 1.8, 1.8 ]
+    }
+  } ],
+  "requestId" : "097f7058-e794-467a-aeb7-2846c64a4a4b"
+}

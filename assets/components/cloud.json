@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "id": "cloud",
+  "name": "漂浮云",
+  "model": {
+    "type": "primitives",
+    "root": {
+      "id": "cloud",
+      "children": [
+        {
+          "id": "puff-1",
+          "geometry": {
+            "type": "icosahedron",
+            "detail": 1
+          },
+          "material": {
+            "color": "#fffcff",
+            "emissive": "#9c9dbf",
+            "emissiveIntensity": 0.64
+          },
+          "transform": {
+            "position": [-5.6, -0.2, 0.95],
+            "scale": [3.6, 1.65, 2.1],
+            "rotation": [0, -1.68, 0]
+          },
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "puff-2",
+          "geometry": {
+            "type": "icosahedron",
+            "detail": 1
+          },
+          "material": {
+            "color": "#fffcff",
+            "emissive": "#9c9dbf",
+            "emissiveIntensity": 0.64
+          },
+          "transform": {
+            "position": [-2.65, 0.68, 0.2],
+            "scale": [4.0, 2.6, 2.25],
+            "rotation": [0, -0.795, 0]
+          },
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "puff-3",
+          "geometry": {
+            "type": "icosahedron",
+            "detail": 1
+          },
+          "material": {
+            "color": "#fffcff",
+            "emissive": "#9c9dbf",
+            "emissiveIntensity": 0.64
+          },
+          "transform": {
+            "position": [0.52, 1.34, 0],
+            "scale": [4.0, 3.2, 2.55],
+            "rotation": [0, 0.156, 0]
+          },
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "puff-4",
+          "geometry": {
+            "type": "icosahedron",
+            "detail": 1
+          },
+          "material": {
+            "color": "#fffcff",
+            "emissive": "#9c9dbf",
+            "emissiveIntensity": 0.64
+          },
+          "transform": {
+            "position": [3.54, 0.56, 0.42],
+            "scale": [3.4, 2.3, 2.15],
+            "rotation": [0, 1.062, 0]
+          },
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "puff-5",
+          "geometry": {
+            "type": "icosahedron",
+            "detail": 1
+          },
+          "material": {
+            "color": "#fffcff",
+            "emissive": "#9c9dbf",
+            "emissiveIntensity": 0.64
+          },
+          "transform": {
+            "position": [6.2, -0.26, 0.71],
+            "scale": [2.55, 1.5, 1.7],
+            "rotation": [0, 1.86, 0]
+          },
+          "castShadow": false,
+          "receiveShadow": false
+        },
+        {
+          "id": "puff-6",
+          "geometry": {
+            "type": "icosahedron",
+            "detail": 1
+          },
+          "material": {
+            "color": "#fffcff",
+            "emissive": "#9c9dbf",
+            "emissiveIntensity": 0.64
+          },
+          "transform": {
+            "position": [1.68, -0.92, 1.65],
+            "scale": [4.7, 1.45, 2.0],
+            "rotation": [0, 0.504, 0]
+          },
+          "castShadow": false,
+          "receiveShadow": false
+        }
+      ]
+    }
+  },
+  "animations": [
+    {
+      "name": "drift",
+      "duration": 44,
+      "loop": true,
+      "tracks": [
+        {
+          "target": "cloud",
+          "property": "position",
+          "axis": "x",
+          "type": "sine",
+          "amplitude": 2.8,
+          "period": 44
+        }
+      ]
+    }
+  ]
+}

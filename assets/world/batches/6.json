@@ -1,0 +1,135 @@
+{
+  "operations" : [ {
+    "type" : "object.update",
+    "objectId" : "sun",
+    "visible" : false
+  }, {
+    "type" : "component.create",
+    "instanceId" : "moon-silver-1",
+    "definition" : {
+      "version" : 1,
+      "id" : "moon-silver",
+      "name" : "银月",
+      "model" : {
+        "type" : "primitives",
+        "root" : {
+          "id" : "moon-root",
+          "children" : [ {
+            "id" : "moon-body",
+            "geometry" : {
+              "type" : "icosahedron",
+              "detail" : 2
+            },
+            "transform" : {
+              "position" : [ 0, 4, 0 ],
+              "scale" : [ 8, 8, 8 ]
+            },
+            "material" : {
+              "color" : "#eef3fb",
+              "emissive" : "#cfe2f8",
+              "emissiveIntensity" : 0.6
+            },
+            "castShadow" : false,
+            "receiveShadow" : false
+          }, {
+            "id" : "moon-crater-a",
+            "geometry" : {
+              "type" : "icosahedron",
+              "detail" : 0
+            },
+            "transform" : {
+              "position" : [ 1.2, 5.6, 3.3 ],
+              "scale" : [ 1.6, 1.6, 0.6 ]
+            },
+            "material" : {
+              "color" : "#c9d4e3",
+              "emissive" : "#a9bdd8",
+              "emissiveIntensity" : 0.35
+            }
+          }, {
+            "id" : "moon-crater-b",
+            "geometry" : {
+              "type" : "icosahedron",
+              "detail" : 0
+            },
+            "transform" : {
+              "position" : [ -1.6, 4.2, 3.3 ],
+              "scale" : [ 1.2, 1.2, 0.5 ]
+            },
+            "material" : {
+              "color" : "#c5d1e4",
+              "emissive" : "#a9bdd8",
+              "emissiveIntensity" : 0.35
+            }
+          }, {
+            "id" : "moon-crater-c",
+            "geometry" : {
+              "type" : "icosahedron",
+              "detail" : 0
+            },
+            "transform" : {
+              "position" : [ 0.4, 1.9, 3.2 ],
+              "scale" : [ 0.9, 0.9, 0.5 ]
+            },
+            "material" : {
+              "color" : "#ccd7e6",
+              "emissive" : "#aec1da",
+              "emissiveIntensity" : 0.3
+            }
+          }, {
+            "id" : "moon-crater-d",
+            "geometry" : {
+              "type" : "icosahedron",
+              "detail" : 0
+            },
+            "transform" : {
+              "position" : [ -2.4, 6.6, 1.8 ],
+              "scale" : [ 0.7, 0.7, 0.4 ]
+            },
+            "material" : {
+              "color" : "#c2cfe2",
+              "emissive" : "#a6b9d4",
+              "emissiveIntensity" : 0.3
+            }
+          } ]
+        }
+      },
+      "animations" : [ {
+        "name" : "moon-drift",
+        "duration" : 20,
+        "loop" : true,
+        "tracks" : [ {
+          "target" : "moon-root",
+          "property" : "position",
+          "axis" : "y",
+          "type" : "sine",
+          "amplitude" : 0.8,
+          "period" : 10,
+          "offset" : 0
+        }, {
+          "target" : "moon-root",
+          "property" : "rotation",
+          "axis" : "y",
+          "type" : "sine",
+          "amplitude" : 0.18,
+          "period" : 20,
+          "phase" : 0
+        }, {
+          "target" : "moon-root",
+          "property" : "rotation",
+          "axis" : "z",
+          "type" : "sine",
+          "amplitude" : 0.06,
+          "period" : 14,
+          "phase" : 0
+        } ]
+      } ]
+    },
+    "transform" : {
+      "position" : [ 31, 32, -98 ],
+      "rotation" : [ 0, 0, 0 ],
+      "scale" : 1
+    }
+  } ],
+  "requestId" : "cca6f1e4-9957-4e98-8b3f-e3148c4e9202"
+}
