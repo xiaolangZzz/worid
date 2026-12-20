@@ -99,6 +99,8 @@ worid 在整个运行会话中只维护一个 Three.js 场景。换场景时，�
 
 `transform` 中的位置和旋转用三元素数组，旋转单位为弧度，缩放可用单值或三元素数组。服务端使用 Bean Validation 检查请求，通过 [JSON Schema](backend/src/main/resources/schema/world-command-response.schema.json) 约束响应结构。浏览器在执行前校验所有操作的类型、参数与对象引用，以及组件定义的节点和轨道。
 
+模型输出解析失败、响应 Schema 校验失败或浏览器拒绝计划时，服务端会附上完整原始输出和校验诊断，请模型修正一次。修正版重新进行解析、Schema 和场景校验后才可写入共享批次。场景版本冲突和浏览器校验通道不可用时按冲突返回。模型返回的用量包含修正轮次。
+
 ### 位置同步
 
 每个页面约每 0.5 秒调用 `POST /api/world/positions`，使用页面独立的 `clientId` 和递增的 `sequence`。空闲时发送镜头位置和空的 `objects`。附身移动时，`objects` 按实例 ID 提交最新位置。随地形移动的物体可附带 `heightAboveGround`，其余物体使用 `null`。为启用移动转向的物体提交可选的 `rotations`，按实例 ID 记录 `x`、`y`、`z` 欧拉角，单位为弧度。

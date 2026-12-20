@@ -94,6 +94,7 @@ button:disabled { cursor: default; opacity: .38; }
 }
 
 .top button { pointer-events: auto; }
+.window-actions { display: flex; align-items: center; gap: 8px; }
 
 .glass {
   background: rgba(14, 24, 20, .84);
@@ -126,7 +127,7 @@ button svg {
   stroke-linejoin: round;
 }
 
-.fullscreen {
+.window-button {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -137,10 +138,21 @@ button svg {
   font-weight: 600;
   white-space: nowrap;
 }
-.fullscreen svg { width: 17px; height: 17px; }
-.fullscreen:hover { background: #24372c; }
+.window-button[hidden] { display: none; }
+.window-button svg { width: 17px; height: 17px; }
+.window-button:hover { background: #24372c; }
 .fullscreen .collapse, .fullscreen[aria-pressed="true"] .expand { display: none; }
 .fullscreen[aria-pressed="true"] .collapse { display: inline; }
+
+.floating-standby {
+  min-height: 100dvh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+}
+.floating-standby[hidden] { display: none; }
+.floating-standby p { margin: 0; }
 
 .controls-guide {
   --ink: #463350;
@@ -296,5 +308,10 @@ button svg {
 @media (max-width: 520px) {
   :root { --edge-x: 14px; }
   .brand { width: min(112px, 30vw); height: 39px; border-radius: 10px; }
-  .fullscreen { height: 40px; gap: 6px; padding: 0 9px; font-size: 12px; }
+  .window-button { height: 40px; gap: 6px; padding: 0 9px; font-size: 12px; }
+}
+
+@media (max-height: 340px) {
+  .controls-guide { top: calc(max(var(--edge-y), env(safe-area-inset-top)) + 52px); transform: none; }
+  .controls-guide ul { gap: 4px; }
 }

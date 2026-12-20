@@ -28,6 +28,8 @@ java -jar backend/target/worid-server-0.1.0.jar
 
 拖动鼠标、触屏滑动或用方向键环顾四周。双击物体可附体，附体后用 WASD 移动、空格跳跃，按 Q 在第一人称和第三人称跟随视角之间切换。按 Home 可解除附体并回到初始位置。按 F 或点击右上角的按钮切换全屏。左侧操作指南可点击 × 关闭。
 
+在支持 Document Picture-in-Picture 的桌面浏览器中，通过 localhost 或 HTTPS 打开页面，点击右上角「置顶小窗」可将当前场景移到浮在其他窗口上方的小窗。点击「移回主页面」或关闭小窗即可返回。独占全屏应用可能遮挡浮窗。
+
 点击物体时显示金色标记和描边，点击地面时用青色标记锁定施法焦点。两个标记可以同时存在。在底部输入魔法咒语，或点击麦克风使用支持 Web Speech API 的浏览器识别普通话。识别结果可以编辑，按回车施法。请求、响应和操作说明见 [世界指令协议](WORLD-COMMAND-PROTOCOL.md)。
 
 ## 共享世界资源
@@ -46,9 +48,11 @@ java -jar backend/target/worid-server-0.1.0.jar
 
 世界指令使用 DeepSeek Responses API 的严格结构化输出。`WorldPlanModelSchema` 从业务响应 Schema 提取 `message` 与 `operations`，保留类型和递归引用，把模型未填写的可选字段表示为 `null`。解析后先验证模型结构，再移除这些空字段，由现有响应 Schema 和浏览器校验数值范围、条件规则与场景引用。
 
+模型输出格式有误或计划未通过校验时，服务端会把原始请求、完整模型输出和校验原因交给模型修正一次。修正后的计划重新通过整套校验后才会写入世界。应用层保留完整的模型输入和输出，消费统计包含修正轮次。
+
 ## 世界指令日志
 
-从项目根目录启动时，后端日志写入 `logs/worid.log`，单文件最多 10 MB 并自动轮转。可用 `WORLD_LOG_FILE` 指定文件路径。世界指令报错时，页面会显示请求 ID，用它可以查到同一次请求的模型调用耗时、响应长度、结束原因、JSON 解析位置或 Schema 校验路径。
+从项目根目录启动时，后端日志写入 `logs/worid.log`，单文件最多 10 MB 并自动轮转。可用 `WORLD_LOG_FILE` 指定文件路径。指令最终失败时，输入框上方显示「咒语释放失败」，与成功提示一样在 1 秒后消失。浏览器控制台记录请求 ID，可用它查询模型调用耗时、响应长度、结束原因和校验诊断。
 
 在 IDEA 控制台搜索 `World command timing` 可以看到每条指令的后端总耗时及阶段耗时，单位为毫秒。`slowestStage` 标出耗时最多的阶段，`failedStage` 标出失败位置。`model` 累计模型服务来回和 SDK 处理时间，每轮另有一条 `World model round`。`browserDetails` 是通过 WebSocket 查询详情的耗时，缓存命中会单独记录。`browserValidation`、`responseSchema` 和 `worldFileWrite` 分别记录浏览器校验、服务端 Schema 校验和静态资源写入。`planning` 和 `chatClient` 包含内部子阶段，汇总时无需重复相加。`chatClientOther` 估算客户端编排的其余耗时。未执行的阶段不会出现在日志中。
 

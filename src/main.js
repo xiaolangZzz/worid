@@ -9,6 +9,7 @@ import { createMagicEffects } from "./magic-effects.js";
 import { createNavigation } from "./navigation.js";
 import { createWorldAudio } from "./world-audio.js";
 import { watchWorldPositions } from "./world-positions.js";
+import { bindFloatingViewer } from "./floating-viewer.js";
 
 const viewer = document.getElementById("viewer");
 const canvas = document.getElementById("world-view");
@@ -30,6 +31,7 @@ function showStatus(message, timeout = 0) {
 }
 
 async function toggleFullscreen() {
+  if (fullscreenButton.hidden) return;
   try {
     if (document.fullscreenElement === viewer) {
       await document.exitFullscreen();
@@ -68,6 +70,9 @@ function startWorld() {
   renderer.shadowMap.autoUpdate = false;
 
   let frame;
+  let frameWindow = window;
+  let windowEvents;
+  let resizeObserver;
   let previousFrame;
   let shadowTime = -Infinity;
   let contextLost = false;
@@ -83,9 +88,10 @@ function startWorld() {
 
   function draw() {
     if (contextLost || frame !== undefined) return;
-    frame = requestAnimationFrame((now) => {
+    frame = frameWindow.requestAnimationFrame(() => {
       frame = undefined;
       if (contextLost) return;
+      const now = performance.now();
       const deltaTime = previousFrame === undefined ? 0 : (now - previousFrame) / 1000;
       previousFrame = now;
       runtime.update(deltaTime);
@@ -118,7 +124,7 @@ function startWorld() {
     onMotion: (id) => runtime.holdModelMotion(id),
     onDetach: () => setPerspective(false),
   });
-  const audio = createWorldAudio(camera, world);
+  const audio = createWorldAudio(camera, world, viewer);
   revision = 0;
   const initialManifest = watchComponentManifest(runtime, (id, message) => {
     showStatus(id === null ? `组件清单读取失败 · ${message}` : `组件 ${id} 加载失败 · ${message}`, 6000);
@@ -138,13 +144,11 @@ function startWorld() {
     },
     onError: (message) => showStatus(message, 4000),
   });
-  document.addEventListener("visibilitychange", () => { previousFrame = undefined; });
-
   function resize() {
     const width = viewer.clientWidth;
     const height = viewer.clientHeight;
     if (!width || !height) return;
-    const pixelRatio = Math.min(devicePixelRatio || 1, 1.75, 3840 / width, 2160 / height);
+    const pixelRatio = Math.min(frameWindow.devicePixelRatio || 1, 1.75, 3840 / width, 2160 / height);
     camera.aspect = width / height;
     const portraitFov = 2 * Math.atan(Math.tan(27 * rad) / camera.aspect) / rad;
     camera.fov = Math.min(100, Math.max(58, portraitFov));
@@ -199,13 +203,29 @@ function startWorld() {
     look(yaw, enabled ? orbitPitch : firstPersonPitch);
   }
 
-  window.addEventListener("keydown", (event) => {
+  function handlePerspectiveKey(event) {
     if ((event.code !== "KeyQ" && event.key.toLowerCase() !== "q") || !navigation.isPossessing()
         || event.repeat || event.isComposing || event.altKey || event.ctrlKey || event.metaKey
         || event.target.closest?.("input, textarea, select, [contenteditable]")) return;
     event.preventDefault();
     setPerspective(!thirdPerson);
-  });
+  }
+
+  function setFrameWindow(nextWindow) {
+    windowEvents?.abort();
+    resizeObserver?.disconnect();
+    if (frame !== undefined) frameWindow.cancelAnimationFrame(frame);
+    frame = previousFrame = undefined;
+    frameWindow = nextWindow;
+    windowEvents = new AbortController();
+    const options = { signal: windowEvents.signal };
+    navigation.bindInput(nextWindow, options);
+    nextWindow.addEventListener("keydown", handlePerspectiveKey, options);
+    nextWindow.document.addEventListener("visibilitychange", () => { previousFrame = undefined; }, options);
+    resizeObserver = new nextWindow.ResizeObserver(resize);
+    resizeObserver.observe(viewer);
+    resize();
+  }
 
   function resetView() {
     navigation.reset();
@@ -247,8 +267,8 @@ function startWorld() {
     resize();
   });
 
-  new ResizeObserver(resize).observe(viewer);
-  resize();
+  setFrameWindow(window);
+  bindFloatingViewer({ viewer, canvas, fullscreenButton, onWindowChange: setFrameWindow, showStatus });
   look(0, homePitch);
   showStatus("");
   return { world, runtime };
