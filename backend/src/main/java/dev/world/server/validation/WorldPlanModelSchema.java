@@ -45,7 +45,8 @@ public class WorldPlanModelSchema {
             var violations = errors.stream().limit(5)
                 .map(error -> error.getInstanceLocation() + " (" + error.getKeyword() + ")").toList();
             LOG.warn("World plan model schema validation failed: errorCount={}, violations={}", errors.size(), violations);
-            throw new InvalidWorldCommandResponseException("模型返回的世界操作不符合结构化输出协议。");
+            throw new InvalidWorldCommandResponseException("模型返回的世界操作不符合结构化输出协议。",
+                errors.stream().map(error -> error.getInstanceLocation() + " " + error.getMessage()).toList());
         }
         removeNullFields(plan);
     }

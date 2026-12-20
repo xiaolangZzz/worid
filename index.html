@@ -25,13 +25,21 @@
     <header class="top">
       <h1 class="brand" lang="en"><img src="./assets/logo.png" alt="worid" width="2172" height="724"></h1>
 
-      <button id="fullscreen" class="glass fullscreen" type="button" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path class="expand" d="M9 4H4v5m11-5h5v5m0 6v5h-5m-6 0H4v-5"/>
-          <path class="collapse" d="M4 9h5V4m11 5h-5V4m5 11h-5v5m-11-5h5v5"/>
-        </svg>
-        <span id="fullscreen-label">全屏</span>
-      </button>
+      <div class="window-actions">
+        <button id="floating-window" class="glass window-button" type="button" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10V5H4v14h6"/><rect x="12" y="12" width="9" height="7" rx="1"/>
+          </svg>
+          <span id="floating-window-label">置顶小窗</span>
+        </button>
+        <button id="fullscreen" class="glass window-button fullscreen" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="expand" d="M9 4H4v5m11-5h5v5m0 6v5h-5m-6 0H4v-5"/>
+            <path class="collapse" d="M4 9h5V4m11 5h-5V4m5 11h-5v5m-11-5h5v5"/>
+          </svg>
+          <span id="fullscreen-label">全屏</span>
+        </button>
+      </div>
     </header>
 
     <aside id="controls-guide" class="controls-guide" aria-labelledby="controls-title">
@@ -63,6 +71,10 @@
 
     <p class="glass status" id="status" role="status">正在生成场景…</p>
   </main>
+  <div id="floating-standby" class="floating-standby" hidden>
+    <p>世界正在置顶小窗中运行</p>
+    <button id="restore-viewer" class="glass window-button" type="button">移回主页面</button>
+  </div>
   <script type="module" src="./src/main.js"></script>
 </body>
 </html>

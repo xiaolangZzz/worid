@@ -32,7 +32,8 @@ public class WorldCommandResponseValidator {
             var violations = errors.stream().limit(5)
                 .map(error -> error.getInstanceLocation() + " (" + error.getKeyword() + ")").toList();
             LOG.warn("World plan schema validation failed: errorCount={}, violations={}", errors.size(), violations);
-            throw new InvalidWorldCommandResponseException();
+            throw new InvalidWorldCommandResponseException("世界操作未通过协议校验。",
+                errors.stream().map(error -> error.getInstanceLocation() + " " + error.getMessage()).toList());
         }
     }
 }

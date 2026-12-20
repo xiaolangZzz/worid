@@ -97,9 +97,11 @@ public class ComponentQueryChannel extends TextWebSocketHandler {
         }
     }
 
-    public String validateOperations(String connectionId, WorldCommandResponse response) {
+    public record ValidationFailure(String message, boolean repairable) {}
+
+    public ValidationFailure validateOperations(String connectionId, WorldCommandResponse response) {
         var connection = connectionId == null ? null : connections.get(connectionId);
-        String unavailable = "无法确认操作适用于当前场景，请重新发送指令。";
+        var unavailable = new ValidationFailure("无法确认操作适用于当前场景，请重新发送指令。", false);
         if (connection == null || !connection.session.isOpen()) return unavailable;
         String id = UUID.randomUUID().toString();
         var result = new CompletableFuture<JsonNode>();
@@ -109,8 +111,13 @@ public class ComponentQueryChannel extends TextWebSocketHandler {
                 "worldRevision", response.baseRevision(), "operations", response.operations()));
             var reply = result.get(5, TimeUnit.SECONDS);
             if (reply == null) return unavailable;
-            return reply.path("valid").asBoolean(false) ? null
-                : reply.path("error").asText(unavailable);
+            if (reply.path("valid").asBoolean(false)) return null;
+            String stale = "世界已有新变动，请重新发送指令。";
+            String error = reply.path("error").asText("");
+            if (reply.path("reason").asText("").equals("scene_changed") || error.equals(stale)) {
+                return new ValidationFailure(stale, false);
+            }
+            return error.isBlank() ? unavailable : new ValidationFailure(error, true);
         } catch (InterruptedException error) {
             Thread.currentThread().interrupt();
             return unavailable;

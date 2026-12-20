@@ -2,7 +2,7 @@ import * as THREE from "three";
 
 const soundDirectory = new URL("../assets/sounds/", import.meta.url);
 
-export function createWorldAudio(camera, world) {
+export function createWorldAudio(camera, world, viewer) {
   const buffers = new Map();
   const emitters = new Map();
   const location = new THREE.Vector3();
@@ -18,8 +18,8 @@ export function createWorldAudio(camera, world) {
     if (listener.context.state !== "running") listener.context.resume().catch(() => {});
   }
 
-  window.addEventListener("pointerup", unlock);
-  window.addEventListener("keydown", unlock);
+  viewer.addEventListener("pointerup", unlock);
+  viewer.addEventListener("keydown", unlock);
 
   function bufferFor(src) {
     let entry = buffers.get(src);

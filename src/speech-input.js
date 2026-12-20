@@ -64,7 +64,7 @@ export function bindSpeechInput(button, input, showFeedback) {
       const available = Math.max(0, input.maxLength - input.value.length + end - start);
       input.setRangeText(transcript.slice(0, available), start, end, "end");
       showFeedback(available ? "" : "输入已达到字数上限。");
-      if (document.activeElement === button) input.focus({ preventScroll: true });
+      if (button.ownerDocument.activeElement === button) input.focus({ preventScroll: true });
     };
 
     try {

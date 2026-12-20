@@ -5,7 +5,11 @@ import java.util.List;
 import tools.jackson.databind.JsonNode;
 
 public interface WorldCommandPlanner {
-    Plan plan(WorldCommandRequest request, String connectionId);
+    String generate(WorldCommandRequest request, String connectionId);
+
+    String repair(WorldCommandRequest request, String connectionId, String previousOutput, List<String> violations);
+
+    Plan parse(String output);
 
     record Plan(String message, List<JsonNode> operations) {}
 }

@@ -103,6 +103,14 @@ public final class WorldCommandTiming implements AutoCloseable {
             ? timing.tokenTotal : null;
     }
 
+    static void repairing() {
+        var timing = CURRENT.get();
+        if (timing != null) {
+            LOG.info("World plan correction requested: failedStage={}", timing.failedStage);
+            timing.failedStage = null;
+        }
+    }
+
     public void completed(int count) {
         operationCount = count;
     }

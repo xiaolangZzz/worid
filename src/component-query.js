@@ -54,9 +54,12 @@ export function createComponentQueryConnection(readDetails, revision, validateOp
         } else if (message.type === "world.validate") {
           const reply = { type: "world.validated", validationId: message.validationId, valid: false };
           try {
-            if (message.worldRevision !== revision()) throw new Error("世界已有新变动，请重新发送指令。");
-            validateOperations(message.operations);
-            reply.valid = true;
+            if (message.worldRevision !== revision()) {
+              reply.reason = "scene_changed";
+            } else {
+              validateOperations(message.operations);
+              reply.valid = true;
+            }
           } catch (error) {
             reply.error = error.message;
           }

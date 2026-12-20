@@ -61,7 +61,7 @@ export function createNavigation(camera, world, { onMove, onMotion, onDetach }) 
     jumpRequested = false;
   }
 
-  window.addEventListener("keydown", (event) => {
+  function handleKeydown(event) {
     const code = movementCode(event);
     if (!attached || !code || event.isComposing || event.altKey || event.ctrlKey || event.metaKey
         || event.target.closest?.("input, textarea, select, [contenteditable]")
@@ -69,11 +69,16 @@ export function createNavigation(camera, world, { onMove, onMotion, onDetach }) 
     event.preventDefault();
     keys.add(code);
     if (code === "Space" && !event.repeat) jumpRequested = true;
-  });
-  window.addEventListener("keyup", (event) => keys.delete(movementCode(event)));
-  window.addEventListener("blur", clearKeys);
-  document.addEventListener("focusin", clearKeys);
-  document.addEventListener("visibilitychange", clearKeys);
+  }
+
+  function bindInput(inputWindow, options) {
+    clearKeys();
+    inputWindow.addEventListener("keydown", handleKeydown, options);
+    inputWindow.addEventListener("keyup", (event) => keys.delete(movementCode(event)), options);
+    inputWindow.addEventListener("blur", clearKeys, options);
+    inputWindow.document.addEventListener("focusin", clearKeys, options);
+    inputWindow.document.addEventListener("visibilitychange", clearKeys, options);
+  }
 
   function follow(object, thirdPerson, yaw, pitch, solids) {
     box.setFromObject(object);
@@ -238,5 +243,5 @@ export function createNavigation(camera, world, { onMove, onMotion, onDetach }) 
     if (attached?.id === id) attached.velocity = 0;
   }
 
-  return { possess, isPossessing: () => Boolean(attached), reset, update, stopObject };
+  return { bindInput, possess, isPossessing: () => Boolean(attached), reset, update, stopObject };
 }

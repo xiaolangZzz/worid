@@ -25,6 +25,7 @@ export function createCommandPanel({
   let focus;
   let selectedId;
   let busy = false;
+  let feedbackTimer;
 
   function screenPosition(event) {
     const rect = canvas.getBoundingClientRect();
@@ -84,10 +85,12 @@ export function createCommandPanel({
     } : null;
   }
 
-  function showFeedback(message, error = false) {
+  function showFeedback(message, error = false, duration = 0) {
+    clearTimeout(feedbackTimer);
     feedback.textContent = message;
     feedback.dataset.error = String(error);
     feedback.hidden = !message;
+    if (message && duration) feedbackTimer = setTimeout(() => showFeedback(""), duration);
   }
 
   const cancelSpeech = bindSpeechInput(document.getElementById("world-mic"), input, showFeedback);
@@ -97,10 +100,9 @@ export function createCommandPanel({
     const instruction = input.value.trim();
     if (busy || !instruction) return;
     cancelSpeech();
-    const requestId = crypto.randomUUID();
-    const pointerContext = currentFocus();
+    let requestId;
     const selectionId = selectedId;
-    const restoreFocus = document.activeElement === input;
+    const restoreFocus = input.ownerDocument.activeElement === input;
     const started = performance.now();
     const stagesMs = {};
     let phase = "worldResourceBefore";
@@ -119,6 +121,8 @@ export function createCommandPanel({
     form.setAttribute("aria-busy", "true");
     showFeedback("正在释放魔法");
     try {
+      requestId = crypto.randomUUID();
+      const pointerContext = currentFocus();
       const changeCount = (await worldChanges.refresh()).length;
       begin("sceneSnapshot");
       const selection = currentSelection(selectionId);
@@ -151,7 +155,6 @@ export function createCommandPanel({
           "X-World-Change-Count": String(changeCount),
         },
         body: JSON.stringify(request),
-        signal: AbortSignal.timeout(120000),
       });
       const payload = await response.json().catch(() => null);
       effects.stopCasting();
@@ -169,12 +172,12 @@ export function createCommandPanel({
         }
       }
       effects.showTokenUsage(payload.totalTokens);
-      showFeedback(payload.message);
+      showFeedback(payload.message, false, 1000);
       if (input.value.trim() === instruction) input.value = "";
       outcome = "ok";
     } catch (error) {
-      const message = error.name === "TimeoutError" ? "世界指令等待超过 2 分钟，请再试一次。" : error.message;
-      showFeedback(`${message}（请求 ID ${requestId}）`, true);
+      console.warn("World command failed", { requestId, stage: phase, error });
+      showFeedback("咒语释放失败", true, 1000);
     } finally {
       const failedStage = outcome === "failed" ? phase : undefined;
       begin();
@@ -186,7 +189,9 @@ export function createCommandPanel({
       input.disabled = false;
       form.hidden = false;
       form.setAttribute("aria-busy", "false");
-      if (restoreFocus && document.activeElement === document.body && !matchMedia("(pointer: coarse)").matches) {
+      const inputDocument = input.ownerDocument;
+      if (restoreFocus && inputDocument.activeElement === inputDocument.body
+          && !inputDocument.defaultView.matchMedia("(pointer: coarse)").matches) {
         input.focus({ preventScroll: true });
       }
     }
